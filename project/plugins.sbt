@@ -3,7 +3,7 @@ resolvers += Resolver.sonatypeCentralSnapshots // used by deploy nightlies, whic
 addSbtPlugin(
   "org.playframework" % "play-docs-sbt-plugin" % sys.props.getOrElse(
     "play.version",
-    "3.1.0-M10-5da0b97a-SNAPSHOT",
+    "3.1.0-M10-7c4735e4-SNAPSHOT",
   )
 )
 

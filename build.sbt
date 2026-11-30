@@ -21,7 +21,7 @@ import Dependencies.publishedScalaVersions
 import Dependencies.resolveScalaVersion
 import Dependencies.scala213Version
 
-// Keep in sync with the Selenium and HtmlUnit driver versions Play's play-test depends on (Play uses Selenide)
+// Keep in sync with the Selenium and HtmlUnit driver versions Play's play-test-browser depends on (Play uses Selenide)
 val SeleniumVersion          = "4.54.0"
 val SeleniumHtmlunitVersion  = "4.54.0"
 val MockitoVersion           = "5.24.0"
